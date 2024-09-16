@@ -1,0 +1,1 @@
+Gewerkt aan mijn squad page pagina van het Amstercampus. Ook gewerkt in figma en een design gemaakt. 
