@@ -7,5 +7,6 @@ Ik heb vandaag mijn Bieb in Bloei pagina afgemaakt, de sprint review voor donder
 - Hoe geef je een button een andere kleur?
 - Hoe maak ik een footer mooi en responsive?
 - Hoe maak ik mijn webpagina responsive voor alle devices?
+- Hoe maak ik een goede readme
 
  
