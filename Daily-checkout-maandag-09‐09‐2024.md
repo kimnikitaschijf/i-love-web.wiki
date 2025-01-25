@@ -1,14 +1,14 @@
-1. Schrijf in je Learning Journal kort op wat je vandaag hebt gedaan. 
-Vandaag zijn we begonnen met een nieuwe opdracht. We werken nu aan een squad page.
+**Wat heb je vandaag gedaan?**  
+Vandaag zijn we gestart met een nieuwe opdracht: het ontwikkelen van een squad-pagina.  
 
-2. Schrijf 3 dingen die je geleerd hebt.
-Miro leren gebruiken. 
-Een breakdown schets maken van ons idee.
-Samenwerken op een visual code pagina.
+**Wat heb je geleerd?**  
+1. Werken met Miro om ideeën en ontwerpen te visualiseren.  
+2. Het maken van een breakdown schets om ons concept beter te begrijpen.  
+3. Samenwerken op een gedeelde Visual Studio Code-pagina.  
 
-3. Schrijf 2 dingen die je interessant vindt
-De nieuwe manier van samenwerken.
-De opdracht.
+**Wat vond je interessant?**  
+- De nieuwe manier van samenwerken binnen een team.  
+- De inhoud en aanpak van de opdracht.  
 
-4. Schrijf 1 ding waar je nog vragen over hebt.
-Hoe je code van meerdere mensen kan samenvoegen.
+**Waar heb je nog vragen over?**  
+Hoe combineer je code van verschillende teamleden op een efficiënte manier?
