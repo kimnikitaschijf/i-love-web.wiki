@@ -1,9 +1,13 @@
-Documenteer wat je vandaag hebt gedaan.
+**Documenteer wat je vandaag hebt gedaan.**  
+Vandaag heb ik voornamelijk besproken wat ik moet doen voor mijn reparatie en hoe ik dit het beste kan aanpakken. We hebben de verschillende stappen doorgenomen en mogelijke uitdagingen besproken, zodat ik goed voorbereid ben voor het uitvoeren van de reparatie.
 
-Ik heb voornamelijk besproken wat ik met mijn reparatie moet doen en hoe ik dit ga aanpakken. 
+**Voeg links toe naar voorbeelden en bronnen.**  
+https://github.com/kimnikitaschijf/look-and-feel-corporate-identity/issues/30
 
-Voeg links toe naar voorbeelden en bronnen.
- 
-Schrijf drie dingen op die je geleerd hebt.
- 
-Schrijf op wat je nu gaat doen.
+**Schrijf drie dingen op die je geleerd hebt.**  
+1. Hoe ik mijn reparatie gestructureerd kan aanpakken om efficiënt te werk te gaan.  
+2. Welke tools en materialen ik nodig heb om de reparatie goed uit te voeren.  
+3. Hoe ik mogelijke problemen kan voorkomen en oplossen tijdens de reparatie.
+
+**Schrijf op wat je nu gaat doen.**  
+Nu ga ik de benodigde materialen verzamelen en de eerste stappen van de reparatie uitvoeren, zodat ik de voortgang kan maken en het probleem kan verhelpen.
