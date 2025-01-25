@@ -1,6 +1,8 @@
-Schrijf in je Learning log
-Documenteer kort wat je vandaag hebt gedaan 
-Noem drie dingen die je vandaag hebt geleerd over Layout Modes
-Schrijf op welke layout modes je nodig hebt voor de leertaak/opdracht van de opdrachtgever
+**Wat heb je vandaag gedaan?**  
+Ik was vandaag niet aanwezig en heb de workshop over Layout Modes niet gevolgd.  
 
-Ik was deze dag niet aanwezig en heb deze workshop niet gevolgd. 
+**Wat heb je geleerd over Layout Modes?**  
+Ik heb de workshop gemist, dus ik heb hier niets nieuws over geleerd.  
+
+**Welke Layout Modes heb je nodig voor de opdracht van de opdrachtgever?**  
+Omdat ik de workshop niet heb gevolgd, weet ik nog niet precies welke Layout Modes nodig zijn voor de opdracht. Ik zal dit later navragen of onderzoeken om dit te achterhalen.  
