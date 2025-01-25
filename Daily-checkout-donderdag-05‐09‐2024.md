@@ -1,13 +1,10 @@
- - Schrijf kort op wat je vandaag hebt gedaan, en nog gaat doet.
-- Schrijf drie studievragen op, bijvoorbeeld
-    Wat maakt JavaScript verschillend van HTML & CSS?
-    ...
-    ...
-- Maak een notitie van wat je nog wilt maken voor de expo van morgen.
+- **Wat heb je vandaag gedaan en wat ga je nog doen?**  
+Vandaag heb ik een workshop gevolgd over de basisprincipes van JavaScript. Later ga ik verder met het voorbereiden van mijn werk voor de expo van morgen.  
 
-Vandaag heb ik een workshop over de basics van JavaScript gevolgd. 
-* Wat maakt JavaScript verschillend van HTML & CSS?
-* Wat zijn dingen die je moet weten over CSS en HTML voordat je begint?
-* Hoevaak gebruik je JavaScript tijdens het coderen?
+- **Studievragen:**  
+1. Wat is het verschil tussen JavaScript, HTML en CSS?  
+1. Wat moet je weten over CSS en HTML voordat je met JavaScript begint?  
+1. Hoe vaak wordt JavaScript gebruikt tijdens het programmeren?  
 
-Ik wil orgen dat de kleuren van mijn visitekaartje goed staan en het lettertype anders is dan de default. 
+- **Notitie voor de expo:**  
+Ik wil ervoor zorgen dat de kleuren van mijn visitekaartje goed zijn afgestemd en dat het lettertype niet meer de standaardkeuze is.
