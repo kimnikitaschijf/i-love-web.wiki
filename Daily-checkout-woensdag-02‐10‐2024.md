@@ -1,11 +1,15 @@
-Bespreek de checkout met de mentor aan je tafel en schrijf dit op in je Learning log: 
-Beschrijf wat je vandaag hebt geleerd. 
-Schrijf op welke CSS feature over typografie je gaat onderzoeken (Em, Vi, Clamp? Iets anders?)
-Schrijf op wat je nu gaat doen voor de opdracht.
+**Wat heb je vandaag geleerd?**
+Vandaag heb ik geleerd dat de minimale lettergrootte op een website niet kleiner mag zijn dan 16px. Dit zorgt ervoor dat de tekst goed leesbaar is voor alle gebruikers, met name voor mensen met visuele beperkingen. Daarnaast heb ik geleerd dat het gebruik van twee tot vier verschillende lettertypes het beste is voor een website. Te veel lettertypes kunnen de site rommelig maken, waardoor de leesbaarheid en de uitstraling negatief beïnvloed worden.
 
-Ik heb vandaag geleerd dat je niet kleiner dan 16px mag gebruiken op je website. Ook heb ik geleerd dat 2-4 lettertypes de max is van een website. 
+**Welke CSS feature over typografie ga je onderzoeken?**
+Ik ga me verder verdiepen in de CSS-eigenschappen "rem" en "em". Ik wil leren hoe ik deze eenheden effectief kan gebruiken om de typografie op mijn website flexibeler en responsiever te maken. Beide zijn relatieve eenheden die helpen om de lettergrootte op verschillende apparaten correct weer te geven. Ik ben al bekend met het feit dat 1 rem gelijk staat aan 16px, maar ik wil dieper ingaan op hoe ik ze optimaal kan gebruiken.
 
-Ik ga rem en em onderzoeken. Dit wil ik meer gaan gebruiken. 
-Ik weet al dat 1rem = 16px
+**Wat ga je nu doen voor de opdracht?**
+Nu ga ik de kennis die ik vandaag heb opgedaan, toepassen op mijn website. Ik zal de lettergroottes aanpassen door gebruik te maken van rem en em, in plaats van vaste pixelwaardes. Dit maakt de website beter schaalbaar en zorgt ervoor dat de tekst op verschillende schermgroottes goed leesbaar blijft. Ik ga ook de keuze van lettertypes herzien en ervoor zorgen dat ik niet meer dan vier lettertypes gebruik, zodat de website er strakker en professioneler uitziet.
 
-Ik ga deze nieuwe informatie toevoegen aan mijn website. 
+
+
+
+
+
+
