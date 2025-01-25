@@ -31,8 +31,8 @@ Ik ben een eerstejaars student Frontend Design & Development en ben op zoek naar
 
 ### **Essentiële Links**
 
-- **Visitekaartje:** [[Bekijk mijn profiel](https://kimnikitaschijf.github.io/your-tribe-profile-card/)](#)  
-- **Squadpagina G1:** [[Bekijk mijn squadpagina](https://robinwouterson.github.io/your-tribe-squad-page/)](#)
+- **Visitekaartje:** [[Bekijk mijn profiel](https://kimnikitaschijf.github.io/your-tribe-profile-card/)]  
+- **Squadpagina G1:** [[Bekijk mijn squadpagina](https://robinwouterson.github.io/your-tribe-squad-page/)]
 
 ---
 
