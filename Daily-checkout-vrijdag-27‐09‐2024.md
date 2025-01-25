@@ -1,15 +1,10 @@
-Schrijf in je Learning log:
-Documenteer wat je vandaag hebt gedaan. Voeg links naar voorbeelden, bronnen en bijvoorbeeld issues met schetsen toe.
-Stel jezelf 3 vragen over wat je hebt geleerd over HTML
-Werk je projectboard bij
+**Wat heb je vandaag gedaan?**  
+Vandaag hebben we een code- en designreview gehouden, waarbij we feedback op elkaars werk hebben gegeven. Ik heb mijn eigen werk besproken en feedback ontvangen, onder andere via deze [[Figma-review](https://github.com/kimnikitaschijf/the-client-website/issues/4)](https://github.com/kimnikitaschijf/the-client-website/issues/4). Vervolgens heb ik kleine verbeterpunten direct verwerkt en grotere aanpassingen ingepland voor volgende week.  
 
-Verwerk de issues en feedback die je vandaag hebt gekregen: 
-Fix de kleintjes meteen
-Plan de grote in voor volgende week
+**Vragen over HTML:**  
+1. Wat is de juiste manier om een leeg HTML-bestand op te starten?  
+2. Hoe kun je een afbeelding klikbaar maken en linken aan een andere pagina?  
+3. Hoe voeg je een knop toe die linkt naar een bestaande website?  
 
- 
- Vandaag hebben we elkaar een code en design review gegeven. [Review figma](https://github.com/kimnikitaschijf/the-client-website/issues/4)
- 
- 1. Hoe je een leeg HTML bestand begint
- 2. Hoe je image's klikbaar maakt
- 3. Hoe je een button linkt aan een huidige website
+**Wat heb je verder gedaan?**  
+Ik heb mijn projectboard bijgewerkt om de voortgang en planning overzichtelijk te houden. De feedback die ik vandaag heb ontvangen, heb ik opgesplitst in kleinere taken die ik direct heb opgelost, en grotere punten die ik heb ingepland om volgende week verder uit te werken.
